@@ -1,0 +1,18 @@
+# Ignore output files and audio
+output/
+*.mp3
+*.wav
+*.mid
+*.midi
+*.xml
+
+# Ignore Python caches and virtual environments
+__pycache__/
+*.pyc
+venv/
+mcp-env/
+.env
+
+# Ignore OS system files
+.DS_Store
+Thumbs.db
